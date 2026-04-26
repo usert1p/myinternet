@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Мой интернет - VPN сервис с подключением через Telegram-бот">
+    <title>Мой интернет - VPN Сервис</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <h1 class="logo">Мой интернет</h1>
+                <nav class="nav">
+                    <a href="#pricing" class="nav__link">Тарифы</a>
+                    <a href="#how-it-works" class="nav__link">Как это работает</a>
+                    <a href="#terms" class="nav__link">Условия</a>
+                    <a href="#contacts" class="nav__link">Контакты</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h2 class="hero__title">Access VPN</h2>
+                <p class="hero__subtitle">Безопасное и быстрое подключение к интернету через VPN. Управление подпиской прямо в Telegram-боте.</p>
+                <p class="hero__description">Для подключения и управления услугой используется Telegram-бот. После оплаты пользователь получает доступ к управлению подпиской и VPN-конфигурациями.</p>
+                <a href="https://t.me/my_internet_vpn_bot" class="btn btn--primary" target="_blank">Перейти в Telegram-бот</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Как это работает</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step__number">1</div>
+                    <h3 class="step__title">Оплатите доступ</h3>
+                    <p class="step__text">Выберите удобный тариф и оплатите через защищенный платежный шлюз</p>
+                </div>
+                <div class="step">
+                    <div class="step__number">2</div>
+                    <h3 class="step__title">Выберите тариф</h3>
+                    <p class="step__text">В Telegram-боте выберите подходящую для вас подписку или разовый доступ</p>
+                </div>
+                <div class="step">
+                    <div class="step__number">3</div>
+                    <h3 class="step__title">Добавьте устройство</h3>
+                    <p class="step__text">Добавьте нужное количество устройств в зависимости от вашего тарифа</p>
+                </div>
+                <div class="step">
+                    <div class="step__number">4</div>
+                    <h3 class="step__title">Подключитесь к VPN</h3>
+                    <p class="step__text">Получите VPN-конфигурацию и подключитесь к одному из поддерживаемых протоколов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Тарифы</h2>
+            
+            <!-- Subscriptions -->
+            <div class="pricing__section">
+                <h3 class="pricing__subtitle">Ежемесячные подписки</h3>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3 class="pricing-card__title">START</h3>
+                        <div class="pricing-card__price">100 <span class="pricing-card__currency">₽</span></div>
+                        <p class="pricing-card__period">в месяц</p>
+                        <ul class="pricing-card__features">
+                            <li class="feature">1 устройство</li>
+                            <li class="feature">WireGuard</li>
+                        </ul>
+                    </div>
+
+                    <div class="pricing-card pricing-card--featured">
+                        <div class="pricing-card__badge">Популярно</div>
+                        <h3 class="pricing-card__title">PRO</h3>
+                        <div class="pricing-card__price">250 <span class="pricing-card__currency">₽</span></div>
+                        <p class="pricing-card__period">в месяц</p>
+                        <ul class="pricing-card__features">
+                            <li class="feature">до 3 устройств</li>
+                            <li class="feature">WireGuard</li>
+                            <li class="feature">VLESS</li>
+                        </ul>
+                    </div>
+
+                    <div class="pricing-card">
+                        <h3 class="pricing-card__title">ULTRA</h3>
+                        <div class="pricing-card__price">500 <span class="pricing-card__currency">₽</span></div>
+                        <p class="pricing-card__period">в месяц</p>
+                        <ul class="pricing-card__features">
+                            <li class="feature">до 5 устройств</li>
+                            <li class="feature">WireGuard</li>
+                            <li class="feature">VLESS</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- One-time Access -->
+            <div class="pricing__section">
+                <h3 class="pricing__subtitle">Разовый доступ</h3>
+                <div class="pricing-grid pricing-grid--single">
+                    <div class="pricing-card">
+                        <h3 class="pricing-card__title">Доступ к боту</h3>
+                        <div class="pricing-card__price">75 <span class="pricing-card__currency">₽</span></div>
+                        <p class="pricing-card__period">один раз</p>
+                        <ul class="pricing-card__features">
+                            <li class="feature">Доступ к Telegram-боту</li>
+                            <li class="feature">Выбор тарифа внутри бота</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Devices -->
+            <div class="pricing__section">
+                <h3 class="pricing__subtitle">Дополнительные устройства</h3>
+                <div class="pricing-grid pricing-grid--single">
+                    <div class="pricing-card">
+                        <h3 class="pricing-card__title">Дополнительное устройство</h3>
+                        <div class="pricing-card__price">100 <span class="pricing-card__currency">₽</span></div>
+                        <p class="pricing-card__period">в месяц</p>
+                        <p class="pricing-card__note">К любому активному тарифу</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terms Section -->
+    <section id="terms" class="terms">
+        <div class="container">
+            <h2 class="section-title">Условия предоставления услуги</h2>
+            <div class="terms-content">
+                <div class="terms-block">
+                    <h3 class="terms-block__title">Предоставление услуги</h3>
+                    <p class="terms-block__text">
+                        Услуга предоставляется в цифровом виде. После оплаты пользователь получает доступ к Telegram-боту, где может выбрать тариф, добавить устройство и получить VPN-конфигурацию. Срок действия подписки зависит от выбранного тарифа. Доступ предоставляется автоматически после подтверждения оплаты.
+                    </p>
+                </div>
+
+                <div class="terms-block">
+                    <h3 class="terms-block__title">Возврат и отказ от покупки</h3>
+                    <p class="terms-block__text">
+                        Пользователь может обратиться в поддержку по контактам, указанным на сайте. Возврат рассматривается индивидуально. Возврат возможен в случае технической невозможности предоставления услуги по вине сервиса. Если услуга была успешно предоставлена и пользователь получил доступ к VPN-конфигурации, возврат может быть ограничен в соответствии с правилами оказания цифровых услуг.
+                    </p>
+                </div>
+
+                <div class="terms-block">
+                    <h3 class="terms-block__title">Поддерживаемые протоколы</h3>
+                    <p class="terms-block__text">
+                        Сервис поддерживает следующие протоколы для подключения VPN:
+                    </p>
+                    <ul class="terms-list">
+                        <li>WireGuard</li>
+                        <li>VLESS</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-content">
+                <div class="contact-item">
+                    <h3 class="contact-item__title">Email</h3>
+                    <a href="mailto:flowr691@gmail.com" class="contact-item__link">flowr691@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <h3 class="contact-item__title">Telegram-бот</h3>
+                    <a href="https://t.me/my_internet_vpn_bot" class="contact-item__link" target="_blank">@my_internet_vpn_bot</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__text">&copy; 2024 Мой интернет. Все права защищены.</p>
+                <div class="footer__links">
+                    <a href="#terms" class="footer__link">Условия предоставления</a>
+                    <a href="#terms" class="footer__link">Возврат и отказ</a>
+                    <a href="#contacts" class="footer__link">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
